@@ -5,7 +5,7 @@ This is a project intended to learn and practice C++ by creating a physics engin
 ## Classes
 Collider https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Collider  
 Entity  https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity  
-Matrix  
+Matrix  https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Matrix  
 PhysicsEngine  
 Rigidbody  
 SfmlUtilities  
