@@ -8,7 +8,7 @@ This is a project intended to learn and practice C++ by creating a physics engin
 [Matrix](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Matrix)  
 [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine)  
 [Rigidbody](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Rigidbody)  
-[SfmlUtilities]()  
+[SfmlUtilities](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/SfmlUtilities)  
 [SphereCollider]()  
 [Vector2]()  
 [World]()  
