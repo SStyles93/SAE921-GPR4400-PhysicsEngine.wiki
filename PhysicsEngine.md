@@ -1,0 +1,15 @@
+# SAE921-GPR4400-PhysicsEngine
+
+This is a project intended to learn and practice C++ by creating a physics engine.
+
+## Classes
+Collider
+Entity
+Matrix
+PhysicsEngine
+Rigidbody
+SfmlUtilities
+SphereCollider
+Vector2
+World
+main
