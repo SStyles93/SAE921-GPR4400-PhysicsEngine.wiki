@@ -3,6 +3,16 @@
 This is a project intended to learn and practice C++ by creating a physics engine.
 
 ## Classes
+Collider
+Entity
+Matrix
+PhysicsEngine
+Rigidbody
+SfmlUtilities
+SphereCollider
+Vector2
+World
+main
 
 
 
