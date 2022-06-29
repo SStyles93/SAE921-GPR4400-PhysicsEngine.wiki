@@ -1,6 +1,6 @@
 # SAE921-GPR4400-PhysicsEngine
 
-This is a project intended to learn and practice C++ by creating a physics engine.
+This is a project intended to learn and practice C++ by creating a [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine).
 
 ## Classes
 [Collider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Collider)  
