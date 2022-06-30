@@ -3,6 +3,7 @@
 This is a project intended to learn and practice C++ by creating a [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine).
 
 ## Classes
+[BoxCollider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/BoxCollider)  
 [Collider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Collider)  
 [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity)  
 [Matrix](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Matrix)  
