@@ -11,7 +11,7 @@ The **FixedUpdate()** will call the **PhysicsUpdate()** of the [PhysicsEngine](h
 The **Update()** will clear the SFML::Window and call the **draw** method on all [Entities](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity)  
 
 Note:  In the current state, the left mouse button is used to instantiate a Sphere and the right mouse button for a Box.  
-The Keys [W][A][S][D] are used to apply forces to all elements in the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine), respectively to their position.
+The Keys [W][A][S][D] are used to apply forces to all Kinematic elements in the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine), respectively to their position.
 
 ## Classes
 [BoxCollider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/BoxCollider)  
