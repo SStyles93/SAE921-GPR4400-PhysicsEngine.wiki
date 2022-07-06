@@ -20,5 +20,5 @@ Default
 ``SetVelocity(const Vector2&)``: Sets the Velocity of the Rigidbody.  
 ``SetGravityScale(const float&)``: Sets the GravityScale of the Rigidbody.  
 ``SetMass(const float&)``: Sets the Mass of the Rigidbody.  
-``SetSphereCollider(std::unique_ptr<SphereCollider>)``: Sets the [SphereCollider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/SphereCollider) of the Rigidbody. 
+``SetSphereCollider(std::unique_ptr<SphereCollider>)``: Sets the [SphereCollider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/SphereCollider) of the Rigidbody.  
 ``IsKinematic(bool)``: Sets the state of the Rigidbody (false = static)
