@@ -8,7 +8,7 @@ In order to use and test this physics engine, you have to instantiate a [World](
 The **Init()** method from the [World](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/World) will initialise the SFML Window.  
 The **CheckEvents()** will wait for user input. If anything related to the user has to be changes it will be in that method.  
 The **FixedUpdate()** will call the **PhysicsUpdate()** of the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine)  
-The **Update()** will clear the SFML::Window and call the draw method on all [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity)  
+The **Update()** will clear the SFML::Window and call the **draw** method on all [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity)s  
 
 Note:  In the current state, the left mouse button is used to instantiate a Sphere and the right mouse button for a Box.  
 The Keys [W][A][S][D] are used to apply forces to all elements in the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine), respectively to their position.
