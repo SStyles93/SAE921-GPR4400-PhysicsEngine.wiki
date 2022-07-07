@@ -1,5 +1,5 @@
 # BinarySpacePartitioning
-The Binary Space Partitioning (BSP) is used to optimise the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine) calculations by reducing the Collision checks between [Rigidbodies](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Rigidbody)
+The Binary Space Partitioning (BSP) is used to optimise the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine) calculations by reducing the [Collision](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Collider) check between [Rigidbodies](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Rigidbody)
 
 ##Content
 ### Constructor & Destructor
