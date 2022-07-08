@@ -14,6 +14,7 @@ Note:  In the current state, the left mouse button is used to instantiate a Sphe
 The Keys [W][A][S][D] are used to apply forces to all Kinematic elements in the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine), respectively to their position.
 
 ## Classes
+[BinarySpacePartitioning](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/BinarySpacePartitioning)  
 [BoxCollider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/BoxCollider)  
 [Collider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Collider)  
 [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity)  
