@@ -1,5 +1,15 @@
 # Rigidbody
 This is the class responsible for the creation of a physical body.
+
+## How to use
+In order to create a Rigidbody you will have to use:  
+``std::unique_ptr<Rigidbody> rigidbodyName = std::make_unique<Rigidbody>();``  
+
+Otherwise you can create one with the [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity) constructors with:  
+``std::make_unique<Rigidbody>()`` as a parameter.  
+
+Note that the Rigidbodies are ``std::unique_ptr``'s because we want them to be deleted if the [entities](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity) are destroyed
+
 ## Content
 ### Constructor & Destructor
 Default
