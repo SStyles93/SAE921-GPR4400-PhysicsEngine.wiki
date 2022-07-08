@@ -14,6 +14,10 @@ For an entity you want to draw (only):
 For an entity you want to draw and make physics collisions:  
 ``std::unique_ptr<Entity> entity1 = std::make_unique<Entity>(std::make_unique<sf::Shape>(shape), std::make_unique<Rigidbody>());``.  
 
+For anything related to Physics you can acces the [Rigidbody](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Rigidbody) by using:  
+``entity1->GetRigidbody()->``  
+Then all the methods from the [Rigidbody](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Rigidbody) will be accessible.  
+
 ## Content
 ### Constructors & Destructor
 ``Entity(Drawable)``: The basic constructor to draw an Entity.  
