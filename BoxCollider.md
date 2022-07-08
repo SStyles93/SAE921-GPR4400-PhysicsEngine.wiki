@@ -1,5 +1,5 @@
 # BoxCollider
-This class is used to create and deal with box collision (AABB)
+This class is used to create a BoxCollider and deal with collisions.
 
 ## Content
 ### Constructor & Destructor
