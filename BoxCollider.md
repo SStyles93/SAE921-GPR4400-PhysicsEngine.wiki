@@ -1,5 +1,6 @@
 # BoxCollider
 This class is used to create a BoxCollider and deal with collisions.
+It is derived from the [Collider](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Collider) class.
 
 ## Content
 ### Constructor & Destructor
