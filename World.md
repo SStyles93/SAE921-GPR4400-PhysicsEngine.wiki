@@ -41,5 +41,7 @@ In the current case it is related to [SFML's](https://www.sfml-dev.org/tutorials
 ``Update()``: Graphical Update.  
 ``AddCircleEntity(sf::Vector2i)``: Adds an [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity) to a given position in parameter (sf::Vector2i).  
 ``AddBoxEntity(sf::Vector2i)``: Adds an [Entity](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity) to a given position in parameter (sf::Vector2i).  
+``Clear()``: Removes all entities.  
+
 ## Variables
 ``deltaTime``: The time elapsed between two frames. Used in the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine).
