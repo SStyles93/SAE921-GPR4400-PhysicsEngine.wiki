@@ -14,8 +14,8 @@ Destructor: Default.
 ``RightOrtho()``: Returns the right orthogonal of the Vector2.  
 ``LeftOrtho()``: Returns the left orthogonal of the Vector2.  
 ``ToString()``: Outputs the X and Y values.  
-``SetOrigin(const Vector2&)``: Sets the origin of the Vector2 to the given ones (X and Y).   
 
+``SetOrigin(const Vector2&)``: Sets the origin of the Vector2 to the given ones (X and Y).   
 
 ### Operator overloading
 ``operator+(const Vector2&)``: Gives the possibility to add two Vector2 together.  
