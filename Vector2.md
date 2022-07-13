@@ -13,7 +13,7 @@ Destructor: Default.
 ``Normalized()``: Returns the lenght of the Vector2 so that its components equal 1.  
 ``RightOrtho()``: Returns the right orthogonal of the Vector2.  
 ``LeftOrtho()``: Returns the left orthogonal of the Vector2.  
-``SetOrigin(const Vector2&)``: Sets the origin of the Vector2 to the given ones (X and Y). 
+``SetOrigin(const Vector2&)``: Sets the origin of the Vector2 to the given ones (X and Y).   
 ``ToString()``: Outputs the X and Y values. 
 
 ### Operator overloading
