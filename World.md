@@ -2,7 +2,6 @@
 This is the class used to create the 2d World in which the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine) can be used.  
 
 ## How to use
-
 ### Loop()
 The World's main method is the ``Loop()``. It will call all the other methods and keep track of time between frames(deltaTime) with a [high_resolution_clock](https://en.cppreference.com/w/cpp/chrono/high_resolution_clock).  
 
