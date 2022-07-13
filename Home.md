@@ -13,7 +13,7 @@ The **Update()** will clear the SFML::Window and call the **draw** method on all
 Note:  In the current state, the left mouse button is used to instantiate a Sphere and the right mouse button for a Box.  
 The Keys [W][A][S][D] are used to apply forces to all Kinematic elements in the [PhysicsEngine](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/PhysicsEngine), respectively to their position.
 [Space] is used to change the Kinematic state of all currently instantiated [entities](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity)'s [rigidbodies](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Rigidbody).  
-[Del] is used to delete all Entitites.
+[Del] is used to delete all [Entitites](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/Entity).  
 [1] is used to add -1 gravtity on the Y axis.  
 [2] is used to add +1 gravtity on the Y axis.  
 
