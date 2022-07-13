@@ -28,6 +28,10 @@ Default
 
 ``SetBSP(BinarySpacePartitioning)``: Sets the [BinarySpacePartitioning](https://github.com/SStyles93/SAE921-GPR4400-PhysicsEngine/wiki/BinarySpacePartitioning) member of the PhysicsEngine.  
 
+``Clear()``: Removes all rigidbodies.  
+
+``GetGravtiy()``: Gets the Grativy.  
+
 ### Private Methods
 ``AddCollision(Rigidbody*, Rigidbody*)``: Method to Add a collision to a list of collisions.  
 ``CheckCollisionDone(Rigidbody*, Rigidbody*)``: Checks in the collision list if the collision was done or not.  
